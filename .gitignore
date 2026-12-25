@@ -1,0 +1,11 @@
+bin/
+obj/
+dist/
+*.exe
+*.obj
+*.res
+*.user
+PowerControl_debug.log
+
+*.obj
+*.res
